@@ -1,0 +1,125 @@
+{
+  "camera_id": "CAM-01",
+  "video": {
+    "file_name": "sample1.mp4",
+    "file_path": "data\\raw_videos\\sample1.mp4",
+    "fps": 59.94,
+    "width": 3840,
+    "height": 2160,
+    "duration_sec": 10.66
+  },
+  "summary": {
+    "total_unique_tracks": 10,
+    "total_events_detected": 2
+  },
+  "unique_tracks": [
+    {
+      "track_id": 1,
+      "class_name": "person",
+      "first_seen_sec": 0.0,
+      "last_seen_sec": 0.4,
+      "frame_count": 3
+    },
+    {
+      "track_id": 2,
+      "class_name": "person",
+      "first_seen_sec": 0.0,
+      "last_seen_sec": 4.6,
+      "frame_count": 14
+    },
+    {
+      "track_id": 3,
+      "class_name": "car",
+      "first_seen_sec": 0.0,
+      "last_seen_sec": 0.2,
+      "frame_count": 2
+    },
+    {
+      "track_id": 4,
+      "class_name": "person",
+      "first_seen_sec": 0.0,
+      "last_seen_sec": 0.0,
+      "frame_count": 1
+    },
+    {
+      "track_id": 6,
+      "class_name": "car",
+      "first_seen_sec": 0.8,
+      "last_seen_sec": 10.21,
+      "frame_count": 28
+    },
+    {
+      "track_id": 7,
+      "class_name": "car",
+      "first_seen_sec": 1.0,
+      "last_seen_sec": 3.0,
+      "frame_count": 11
+    },
+    {
+      "track_id": 8,
+      "class_name": "bus",
+      "first_seen_sec": 1.8,
+      "last_seen_sec": 3.2,
+      "frame_count": 6
+    },
+    {
+      "track_id": 24,
+      "class_name": "car",
+      "first_seen_sec": 6.81,
+      "last_seen_sec": 6.81,
+      "frame_count": 1
+    },
+    {
+      "track_id": 32,
+      "class_name": "car",
+      "first_seen_sec": 8.41,
+      "last_seen_sec": 8.41,
+      "frame_count": 1
+    },
+    {
+      "track_id": 38,
+      "class_name": "car",
+      "first_seen_sec": 10.21,
+      "last_seen_sec": 10.61,
+      "frame_count": 3
+    }
+  ],
+  "events": [
+    {
+      "event_index": 1,
+      "camera_id": "CAM-01",
+      "event_type": "LOITERING",
+      "severity": "Medium",
+      "description": "Person (Track #2) remained in CAM-01 view for 4.6s.",
+      "confidence": 0.5756,
+      "start_time_sec": 0.0,
+      "end_time_sec": 4.6,
+      "track_ids": [
+        2
+      ],
+      "trigger_alert": false,
+      "evidence": {
+        "clip_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev01_loitering.mp4",
+        "keyframe_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev01_loitering_keyframe.jpg"
+      }
+    },
+    {
+      "event_index": 2,
+      "camera_id": "CAM-01",
+      "event_type": "VEHICLE_PROLONGED_PRESENCE",
+      "severity": "Low",
+      "description": "Car (Track #6) tracked in CAM-01 for 9.41s.",
+      "confidence": 0.4606,
+      "start_time_sec": 0.8,
+      "end_time_sec": 10.21,
+      "track_ids": [
+        6
+      ],
+      "trigger_alert": false,
+      "evidence": {
+        "clip_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence.mp4",
+        "keyframe_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence_keyframe.jpg"
+      }
+    }
+  ]
+}

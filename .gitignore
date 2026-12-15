@@ -1,0 +1,8 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+*.jpg
+.env
+!cv-module/outputs/*.json
