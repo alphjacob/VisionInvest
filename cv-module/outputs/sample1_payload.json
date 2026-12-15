@@ -99,8 +99,8 @@
       ],
       "trigger_alert": false,
       "evidence": {
-        "clip_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev01_loitering.mp4",
-        "keyframe_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev01_loitering_keyframe.jpg"
+        "clip_path": "C:\\Users\\anagh\\VisionInvest\\cv-module\\data\\event_clips\\sample1\\sample1_ev01_loitering.mp4",
+        "keyframe_path": "C:\\Users\\anagh\\VisionInvest\\cv-module\\data\\event_clips\\sample1\\sample1_ev01_loitering_keyframe.jpg"
       }
     },
     {
@@ -117,8 +117,8 @@
       ],
       "trigger_alert": false,
       "evidence": {
-        "clip_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence.mp4",
-        "keyframe_path": "C:\\Users\\anagh\\visioninvest-cv\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence_keyframe.jpg"
+        "clip_path": "C:\\Users\\anagh\\VisionInvest\\cv-module\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence.mp4",
+        "keyframe_path": "C:\\Users\\anagh\\VisionInvest\\cv-module\\data\\event_clips\\sample1\\sample1_ev02_vehicle_prolonged_presence_keyframe.jpg"
       }
     }
   ]
