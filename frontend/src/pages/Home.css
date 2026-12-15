@@ -1,94 +1,359 @@
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+/* ==============================
+   MAIN HOME CONTAINER
+============================== */
 
 .home-container {
+  width: 100%;
   min-height: 100vh;
   background-color: #ffffff;
   color: #0f172a;
-  font-family: Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
 
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 25px 60px;
+  padding: 22px 7%;
   background-color: #ffffff;
   border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .navbar h2 {
-  color: #0f172a;
-  font-size: 26px;
+  color: #1e40af;
+  font-size: 25px;
+  font-weight: 700;
 }
 
 .nav-links {
   display: flex;
+  align-items: center;
   gap: 30px;
 }
 
 .nav-links a {
-  color: #0f172a;
+  color: #334155;
   text-decoration: none;
-  font-size: 16px;
+  font-size: 15px;
+  font-weight: 500;
 }
 
 .nav-links a:hover {
   color: #2563eb;
 }
 
+.nav-links .nav-login {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 23px;
+  border-radius: 7px;
+}
+
+.nav-links .nav-login:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
 .hero-section {
-  min-height: 80vh;
+  min-height: 570px;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 30px;
+  padding: 70px 20px;
+
+  /* Clearly visible blue gradient */
+  background: linear-gradient(
+    135deg,
+    #dbeafe 0%,
+    #eff6ff 55%,
+    #e0e7ff 100%
+  );
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.hero-tag {
+  display: inline-block;
+  color: #1e40af;
+  background-color: #bfdbfe;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
 }
 
 .hero-section h1 {
-  font-size: 42px;
-  margin-bottom: 20px;
   color: #0f172a;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 750;
+  margin-bottom: 22px;
+}
+
+.hero-section h1 span {
+  color: #2563eb;
 }
 
 .hero-section p {
-  font-size: 18px;
-  max-width: 650px;
-  line-height: 1.7;
-  color: #475569;
-  margin-bottom: 30px;
+  max-width: 680px;
+  margin: 0 auto 30px;
+  color: #334155;
+  font-size: 17px;
+  line-height: 1.8;
 }
 
-.hero-section button {
-  padding: 14px 35px;
-  background-color: #2563eb;
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  font-size: 16px;
-  cursor: pointer;
+/* ==============================
+   HERO BUTTONS
+============================== */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
-.hero-section button:hover {
-  background-color: #1d4ed8;
+.get-started-btn,
+.learn-more-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.2s ease;
 }
 
 .get-started-btn {
-  display: inline-block;
-  padding: 14px 35px;
   background-color: #2563eb;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-  font-size: 16px;
+  color: #ffffff;
 }
 
 .get-started-btn:hover {
   background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.learn-more-btn {
+  color: #1e40af;
+  border: 1px solid #2563eb;
+  background-color: #ffffff;
+}
+
+.learn-more-btn:hover {
+  background-color: #eff6ff;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-section {
+  padding: 75px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.about-section h2,
+.features-section h2 {
+  color: #0f172a;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.about-section p {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ==============================
+   FEATURES SECTION
+============================== */
+
+.features-section {
+  padding: 75px 7%;
+  text-align: center;
+  background-color: #eff6ff;
+}
+
+.features-subtitle {
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.features-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background-color: #ffffff;
+  padding: 35px 25px;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  background-color: #dbeafe;
+  color: #2563eb;
+  border-radius: 12px;
+  font-size: 30px;
+}
+
+.feature-card h3 {
+  color: #0f172a;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.home-footer {
+  padding: 35px 20px;
+  text-align: center;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.home-footer h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.home-footer p {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.home-footer .copyright {
+  color: #94a3b8;
+  margin-top: 20px;
+}
+
+/* ==============================
+   TABLET RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .navbar h2 {
+    font-size: 19px;
+  }
+
+  .hero-section h1 {
+    font-size: 34px;
+  }
+
+  .hero-section p {
+    font-size: 15px;
+  }
+
+  .features-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-section h2,
+  .features-section h2 {
+    font-size: 27px;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section h1 {
+    font-size: 29px;
+  }
+
+  .hero-section {
+    min-height: 500px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .get-started-btn,
+  .learn-more-btn {
+    width: 200px;
+  }
+
+  .about-section,
+  .features-section {
+    padding: 50px 20px;
+  }
 }

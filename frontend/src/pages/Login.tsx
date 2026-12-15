@@ -1,7 +1,7 @@
 
 import { useState } from 'react';
-import './Login.css';
 import { Link } from 'react-router-dom';
+import './Login.css';
 
 function Login() {
   const [email, setEmail] = useState('');
@@ -21,6 +21,7 @@ function Login() {
       <div className="login-card">
 
         <h1>VISIONINVEST</h1>
+
         <p className="subtitle">
           AI-Powered CCTV Investigation System
         </p>
@@ -43,11 +44,17 @@ function Login() {
         />
 
         <button onClick={handleLogin}>Login</button>
-        
-        <p>
-         Back to <Link to="/">Home</Link>
+
+        <p className="login-footer">
+          Don't have an account?{' '}
+          <Link to="/register">Register here</Link>
         </p>
-        <p>{message}</p>
+
+        <p className="login-footer">
+          Back to <Link to="/">Home</Link>
+        </p>
+
+        <p className="login-message">{message}</p>
 
       </div>
     </div>
