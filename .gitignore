@@ -1,0 +1,15 @@
+# Python virtual environment
+backend/.venv/
+
+# Environment variables and secrets
+backend/.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
