@@ -1,0 +1,42 @@
+[
+    {
+        "event_id": "EVT001",
+        "camera_id": "CAM01",
+        "timestamp": "2026-12-16T10:42:00+05:30",
+        "location": "Main Entrance",
+        "object_type": "Person",
+        "description": "Person carrying a black backpack",
+        "confidence": 0.95,
+        "video_reference": "videos/cam01.mp4"
+    },
+    {
+        "event_id": "EVT002",
+        "camera_id": "CAM02",
+        "timestamp": "2026-12-16T10:44:00+05:30",
+        "location": "Corridor",
+        "object_type": "Person",
+        "description": "Person carrying a black backpack walking through corridor",
+        "confidence": 0.92,
+        "video_reference": "videos/cam02.mp4"
+    },
+    {
+        "event_id": "EVT003",
+        "camera_id": "CAM03",
+        "timestamp": "2026-12-16T10:47:00+05:30",
+        "location": "Parking Area",
+        "object_type": "Person",
+        "description": "Person carrying a black backpack near a vehicle",
+        "confidence": 0.89,
+        "video_reference": "videos/cam03.mp4"
+    },
+    {
+        "event_id": "EVT004",
+        "camera_id": "CAM04",
+        "timestamp": "2026-12-16T10:50:00+05:30",
+        "location": "Exit Gate",
+        "object_type": "Car",
+        "description": "White car leaving the premises",
+        "confidence": 0.97,
+        "video_reference": "videos/cam04.mp4"
+    }
+]

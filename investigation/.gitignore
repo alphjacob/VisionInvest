@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment credentials
+.env
+.env.*
+
+# Generated investigation reports
+reports/*.pdf
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# CCTV footage and evidence files
+videos/
+evidence_files/
